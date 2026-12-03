@@ -1,0 +1,8 @@
+{
+  "name": "PerimeterLens — External Security Testing & Posture Workbench",
+  "description": "External black-box website security posture scanner, 7-step assessment workflow, port exposure analyzer, and executive remediation reporting console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
